@@ -24,3 +24,5 @@ Een `aria-label` kan de toegankelijke naam van een link overschrijven. Daarom is
 ## Bron
 
 [Uitleg over aria-label](https://eye-able.com/nl/blog/aria-label)
+
+_Bij mijn HvanA-website heb ik deze aandachtspunten toegepast door de focusstates, het kleurcontrast, de toetsenbordnavigatie en de werking van de screenreader te testen. Hierdoor heb ik beter leren begrijpen hoe mensen een website op verschillende manieren gebruiken._
